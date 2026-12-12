@@ -1,0 +1,4 @@
+1 ICON "icon.ico"
+101 RCDATA "logo.png"
+102 RCDATA "phoenixcord.dll"
+1 24 "installer.manifest"
