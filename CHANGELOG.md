@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1
+
+- The slash command menu is much faster. Phoenix rebuilt and copied every available command, often thousands, on each keystroke. PhoenixCord now builds the list once and reuses it while you type, refreshing it after a short pause or when you switch channels.
+
 ## v1.1.0
 
 ### New plugins

@@ -25,8 +25,8 @@ namespace gp = Gdiplus;
 
 #include "pe_patch.h"
 
-static const wchar_t kInstallerVersion[] = L"1.1.0";
-static const wchar_t kPhoenixCordVersion[] = L"1.1.0";
+static const wchar_t kInstallerVersion[] = L"1.1.1";
+static const wchar_t kPhoenixCordVersion[] = L"1.1.1";
 static const wchar_t kGithubUrl[] = L"https://github.com/SpeediBoiWasTaken/PhoenixCord";
 static const wchar_t kBackupSuffix[] = L".phoenixcord.bak";
 

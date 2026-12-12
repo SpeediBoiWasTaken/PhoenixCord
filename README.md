@@ -1,6 +1,6 @@
 # PhoenixCord
 
-![](https://img.shields.io/badge/version-1.1.0-d64933?style=for-the-badge&labelColor=282828)
+![](https://img.shields.io/badge/version-1.1.1-d64933?style=for-the-badge&labelColor=282828)
 [![GitLab Mirror](https://img.shields.io/static/v1?style=for-the-badge&label=GitLab%20Mirror&message=gitlab.com/lolspeediboi/Phoenix-Cord&color=fc6d26&logo=gitlab&logoColor=white&labelColor=282828)](https://gitlab.com/lolspeediboi/Phoenix-Cord)
 
 The plugin loader for the native Phoenix desktop client
