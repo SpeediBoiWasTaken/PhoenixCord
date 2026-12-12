@@ -22,6 +22,7 @@ void boot() {
     installRedText();
     installMessageMenu();
     installSettingsPages();
+    installFastCommandBar();
     startEnabledPlugins();
     endHookBatch();
     QueryPerformanceCounter(&t1);

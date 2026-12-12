@@ -85,5 +85,6 @@ bool gatewayHookInstalled();
 void installGatewayHook();
 
 void startUi();
+void installFastCommandBar();
 void openSettings();
 }
