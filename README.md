@@ -7,6 +7,8 @@ The plugin loader for the native Phoenix desktop client
 
 <p align="center"><img src="installer/res/logo.png" width="128" alt="PhoenixCord logo"></p>
 
+GitLab isn't update anymore
+
 ## Features
 
 -   Easy to install: one installer, pick your client, click Install
